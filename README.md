@@ -27,7 +27,7 @@ Make sure you have Node.js and npm installed. You can download them from [Node.j
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/RushilJalal/QuitWise
+   git clone https://github.com/RohitTomer28/QuitWise
    ```
 2. Navigate to the project directory:
    ```sh
